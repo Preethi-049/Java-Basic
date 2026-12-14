@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class workout7 {
+public class PrimeNumber {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
