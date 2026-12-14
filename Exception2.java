@@ -7,7 +7,7 @@ class SampleException extends Exception {
     }
 }
 
-class exception2{
+class Exception2{
     public static void main(String args[]) {
         try {
             throw new SampleException("This is my home");
