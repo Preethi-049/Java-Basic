@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class workout8 {
+public class Odd_Even {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
