@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class workout10 {
+public class gcd_lcm {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
