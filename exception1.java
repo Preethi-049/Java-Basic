@@ -1,7 +1,7 @@
 import java.io.*;
 import java.util.*;
 
-class Sample {
+class exception1 {
     public static void main(String args[]) {
         int a, b, c;
 
