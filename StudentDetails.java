@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class studentdetails{
+public class StudentDetails{
     Scanner scan=new Scanner(System.in);
     String name;
     int rno;
