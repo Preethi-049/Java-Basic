@@ -1,4 +1,4 @@
-public class workout2 {
+public class CountCharacters {
     public static void main(String[] args) {
         String s1 = "12345";
         int temp = 0;
