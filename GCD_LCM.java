@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class gcd_lcm {
+public class GCD_LCM {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
