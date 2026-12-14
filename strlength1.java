@@ -1,5 +1,5 @@
 import java.util.Scanner;
-4public class workout14 {
+public class strlength1{
     public static void main(String[] args) {
         Scanner scan=new Scanner(System.in);
         int len=Integer.parseInt(scan.nextLine());
