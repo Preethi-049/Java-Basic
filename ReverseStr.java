@@ -1,4 +1,4 @@
-public class reversestr{
+public class ReverseStr{
     public static void main(String[] args) {
         String s1 = "PREETHI";
         String s2 = " ";
