@@ -1,6 +1,6 @@
 
 
-class palindrome{
+class Palindrome{
    public static void main(String[] args) {
        String s1= "Madam";
        String s2=" ";
