@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class prbm2 {
+public class employeedetails {
     Scanner scan = new Scanner(System.in); 
     int empID;
     String empname;
