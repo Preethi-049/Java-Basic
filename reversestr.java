@@ -1,4 +1,4 @@
-public class workout {
+public class reversestr{
     public static void main(String[] args) {
         String s1 = "PREETHI";
         String s2 = " ";
